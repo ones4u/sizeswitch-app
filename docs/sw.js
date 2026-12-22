@@ -1,5 +1,5 @@
 /* SizeSwitch service worker — offline-first app shell (cache-first, network fallback). */
-const CACHE = "sizeswitch-v1.0.1";
+const CACHE = "sizeswitch-v1.0.2";
 const ASSETS = [
   "./",
   "./index.html",
