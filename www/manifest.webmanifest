@@ -1,0 +1,18 @@
+{
+  "name": "SizeSwitch — Shoe, Clothes, Ring & Cooking Converter",
+  "short_name": "SizeSwitch",
+  "description": "Instant US/UK/EU/KR/JP/CN shoe, clothing, ring and paper size conversions plus cooking unit converter. Works offline; size profiles stay on your device.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1f6feb",
+  "lang": "en",
+  "categories": ["utilities", "shopping", "lifestyle"],
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

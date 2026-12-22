@@ -1,0 +1,1592 @@
+{
+  "schemaVersion": 1,
+  "checked": "2026-12-22",
+  "reviewDue": "2027-12-22",
+  "disclaimer": {
+    "en": "Charts are common international conversion tables. Fit varies by brand, model and measuring method — always check the brand's own size chart before buying.",
+    "ko": "차트는 널리 쓰이는 국제 변환표 기준입니다. 브랜드·모델·계량법에 따라 실측이 다르니 구매 전 브랜드 사이즈표를 확인하세요."
+  },
+  "sources": [
+    {
+      "label": "ISO 216 / ISO 269 — paper sizes A, B, C series",
+      "url": "https://www.iso.org/standard/36631.html"
+    },
+    {
+      "label": "ISO 8653 — jewellery ring sizes (inner circumference)",
+      "url": "https://www.iso.org/standard/56994.html"
+    },
+    {
+      "label": "ISO 9407 — Mondopoint shoe sizing (foot length mm)",
+      "url": "https://www.iso.org/standard/65742.html"
+    },
+    {
+      "label": "NIST Handbook 44 — US customary cup, tbsp, tsp, oz, lb definitions",
+      "url": "https://www.nist.gov/pml/nist-handbook-44"
+    },
+    {
+      "label": "Shoe size systems (Paris point, barleycorn, Mondopoint)",
+      "url": "https://en.wikipedia.org/wiki/Shoe_size"
+    }
+  ],
+  "charts": {
+    "shoes": {
+      "men": {
+        "label": "Men",
+        "ko": "남성",
+        "unit": "US",
+        "source": "Common US/UK/EU/JP conversion table (Paris point EU, barleycorn US/UK, Mondopoint JP/KR)",
+        "note": "Sports brands (Nike, adidas) often run half a size small vs. EU — check brand chart.",
+        "rows": [
+          {
+            "us": 6,
+            "uk": 5,
+            "eu": 38.5,
+            "jpCm": 24,
+            "krMm": 240,
+            "cnMm": 240
+          },
+          {
+            "us": 6.5,
+            "uk": 5.5,
+            "eu": 39,
+            "jpCm": 24.5,
+            "krMm": 245,
+            "cnMm": 245
+          },
+          {
+            "us": 7,
+            "uk": 6,
+            "eu": 40,
+            "jpCm": 25,
+            "krMm": 250,
+            "cnMm": 250
+          },
+          {
+            "us": 7.5,
+            "uk": 6.5,
+            "eu": 40.5,
+            "jpCm": 25.5,
+            "krMm": 255,
+            "cnMm": 255
+          },
+          {
+            "us": 8,
+            "uk": 7,
+            "eu": 41,
+            "jpCm": 26,
+            "krMm": 260,
+            "cnMm": 260
+          },
+          {
+            "us": 8.5,
+            "uk": 7.5,
+            "eu": 42,
+            "jpCm": 26.5,
+            "krMm": 265,
+            "cnMm": 265
+          },
+          {
+            "us": 9,
+            "uk": 8,
+            "eu": 42.5,
+            "jpCm": 27,
+            "krMm": 270,
+            "cnMm": 270
+          },
+          {
+            "us": 9.5,
+            "uk": 8.5,
+            "eu": 43,
+            "jpCm": 27.5,
+            "krMm": 275,
+            "cnMm": 275
+          },
+          {
+            "us": 10,
+            "uk": 9,
+            "eu": 44,
+            "jpCm": 28,
+            "krMm": 280,
+            "cnMm": 280
+          },
+          {
+            "us": 10.5,
+            "uk": 9.5,
+            "eu": 44.5,
+            "jpCm": 28.5,
+            "krMm": 285,
+            "cnMm": 285
+          },
+          {
+            "us": 11,
+            "uk": 10,
+            "eu": 45,
+            "jpCm": 29,
+            "krMm": 290,
+            "cnMm": 290
+          },
+          {
+            "us": 11.5,
+            "uk": 10.5,
+            "eu": 45.5,
+            "jpCm": 29.5,
+            "krMm": 295,
+            "cnMm": 295
+          },
+          {
+            "us": 12,
+            "uk": 11,
+            "eu": 46,
+            "jpCm": 30,
+            "krMm": 300,
+            "cnMm": 300
+          },
+          {
+            "us": 12.5,
+            "uk": 11.5,
+            "eu": 47,
+            "jpCm": 30.5,
+            "krMm": 305,
+            "cnMm": 305
+          },
+          {
+            "us": 13,
+            "uk": 12,
+            "eu": 47.5,
+            "jpCm": 31,
+            "krMm": 310,
+            "cnMm": 310
+          },
+          {
+            "us": 14,
+            "uk": 13,
+            "eu": 48.5,
+            "jpCm": 32,
+            "krMm": 320,
+            "cnMm": 320
+          },
+          {
+            "us": 15,
+            "uk": 14,
+            "eu": 49.5,
+            "jpCm": 33,
+            "krMm": 330,
+            "cnMm": 330
+          }
+        ]
+      },
+      "women": {
+        "label": "Women",
+        "ko": "여성",
+        "unit": "US",
+        "source": "Common US/UK/EU/JP conversion table (Paris point EU, barleycorn US/UK, Mondopoint JP/KR)",
+        "note": "Brand fit varies; EU 38 is commonly US 7.5–8.",
+        "rows": [
+          {
+            "us": 4,
+            "uk": 2,
+            "eu": 34.5,
+            "jpCm": 21.5,
+            "krMm": 215,
+            "cnMm": 215
+          },
+          {
+            "us": 4.5,
+            "uk": 2.5,
+            "eu": 35,
+            "jpCm": 22,
+            "krMm": 220,
+            "cnMm": 220
+          },
+          {
+            "us": 5,
+            "uk": 3,
+            "eu": 35.5,
+            "jpCm": 22.5,
+            "krMm": 225,
+            "cnMm": 225
+          },
+          {
+            "us": 5.5,
+            "uk": 3.5,
+            "eu": 36,
+            "jpCm": 23,
+            "krMm": 230,
+            "cnMm": 230
+          },
+          {
+            "us": 6,
+            "uk": 4,
+            "eu": 36.5,
+            "jpCm": 23,
+            "krMm": 230,
+            "cnMm": 230
+          },
+          {
+            "us": 6.5,
+            "uk": 4.5,
+            "eu": 37,
+            "jpCm": 23.5,
+            "krMm": 235,
+            "cnMm": 235
+          },
+          {
+            "us": 7,
+            "uk": 5,
+            "eu": 37.5,
+            "jpCm": 24,
+            "krMm": 240,
+            "cnMm": 240
+          },
+          {
+            "us": 7.5,
+            "uk": 5.5,
+            "eu": 38,
+            "jpCm": 24,
+            "krMm": 240,
+            "cnMm": 240
+          },
+          {
+            "us": 8,
+            "uk": 6,
+            "eu": 38.5,
+            "jpCm": 24.5,
+            "krMm": 245,
+            "cnMm": 245
+          },
+          {
+            "us": 8.5,
+            "uk": 6.5,
+            "eu": 39,
+            "jpCm": 25,
+            "krMm": 250,
+            "cnMm": 250
+          },
+          {
+            "us": 9,
+            "uk": 7,
+            "eu": 39.5,
+            "jpCm": 25,
+            "krMm": 250,
+            "cnMm": 250
+          },
+          {
+            "us": 9.5,
+            "uk": 7.5,
+            "eu": 40,
+            "jpCm": 25.5,
+            "krMm": 255,
+            "cnMm": 255
+          },
+          {
+            "us": 10,
+            "uk": 8,
+            "eu": 40.5,
+            "jpCm": 26,
+            "krMm": 260,
+            "cnMm": 260
+          },
+          {
+            "us": 10.5,
+            "uk": 8.5,
+            "eu": 41,
+            "jpCm": 26,
+            "krMm": 260,
+            "cnMm": 260
+          },
+          {
+            "us": 11,
+            "uk": 9,
+            "eu": 41.5,
+            "jpCm": 26.5,
+            "krMm": 265,
+            "cnMm": 265
+          },
+          {
+            "us": 12,
+            "uk": 10,
+            "eu": 42.5,
+            "jpCm": 27.5,
+            "krMm": 275,
+            "cnMm": 275
+          }
+        ]
+      },
+      "kids": {
+        "label": "Kids",
+        "ko": "키즈",
+        "unit": "US",
+        "source": "Common kids US/UK/EU/JP conversion table",
+        "note": "Children's fitting varies widely; measure foot length in cm.",
+        "rows": [
+          {
+            "us": 8,
+            "uk": 7.5,
+            "eu": 24,
+            "jpCm": 14.5,
+            "krMm": 145,
+            "cnMm": 145
+          },
+          {
+            "us": 9,
+            "uk": 8.5,
+            "eu": 25,
+            "jpCm": 15,
+            "krMm": 150,
+            "cnMm": 150
+          },
+          {
+            "us": 10,
+            "uk": 9.5,
+            "eu": 26,
+            "jpCm": 16,
+            "krMm": 160,
+            "cnMm": 160
+          },
+          {
+            "us": 11,
+            "uk": 10.5,
+            "eu": 27.5,
+            "jpCm": 17,
+            "krMm": 170,
+            "cnMm": 170
+          },
+          {
+            "us": 12,
+            "uk": 11.5,
+            "eu": 29,
+            "jpCm": 18,
+            "krMm": 180,
+            "cnMm": 180
+          },
+          {
+            "us": 13,
+            "uk": 12.5,
+            "eu": 30.5,
+            "jpCm": 19,
+            "krMm": 190,
+            "cnMm": 190
+          },
+          {
+            "us": 1,
+            "uk": 13.5,
+            "eu": 32,
+            "jpCm": 19.5,
+            "krMm": 195,
+            "cnMm": 195
+          },
+          {
+            "us": 2,
+            "uk": 1.5,
+            "eu": 33,
+            "jpCm": 20.5,
+            "krMm": 205,
+            "cnMm": 205
+          },
+          {
+            "us": 3,
+            "uk": 2.5,
+            "eu": 34,
+            "jpCm": 21,
+            "krMm": 210,
+            "cnMm": 210
+          },
+          {
+            "us": 4,
+            "uk": 3.5,
+            "eu": 35.5,
+            "jpCm": 22,
+            "krMm": 220,
+            "cnMm": 220
+          },
+          {
+            "us": 5,
+            "uk": 4.5,
+            "eu": 36.5,
+            "jpCm": 23,
+            "krMm": 230,
+            "cnMm": 230
+          },
+          {
+            "us": 6,
+            "uk": 5.5,
+            "eu": 37.5,
+            "jpCm": 23.5,
+            "krMm": 235,
+            "cnMm": 235
+          },
+          {
+            "us": 7,
+            "uk": 6.5,
+            "eu": 39,
+            "jpCm": 24.5,
+            "krMm": 245,
+            "cnMm": 245
+          }
+        ]
+      }
+    },
+    "apparel": {
+      "womenTops": {
+        "label": "Women — tops",
+        "ko": "여성 상의",
+        "source": "Common US/UK/EU/JP/KR letter & numeric conversion table",
+        "note": "EU 36 = US 4 = UK 8 (common). KR 44/55/66/77/88 are Korean nominal sizes.",
+        "rows": [
+          {
+            "letter": "XS",
+            "us": 0,
+            "uk": 4,
+            "eu": 32,
+            "jp": 3,
+            "kr": 44
+          },
+          {
+            "letter": "XS",
+            "us": 2,
+            "uk": 6,
+            "eu": 34,
+            "jp": 5,
+            "kr": 44
+          },
+          {
+            "letter": "S",
+            "us": 4,
+            "uk": 8,
+            "eu": 36,
+            "jp": 7,
+            "kr": 55
+          },
+          {
+            "letter": "S",
+            "us": 6,
+            "uk": 10,
+            "eu": 38,
+            "jp": 9,
+            "kr": 55
+          },
+          {
+            "letter": "M",
+            "us": 8,
+            "uk": 12,
+            "eu": 40,
+            "jp": 11,
+            "kr": 66
+          },
+          {
+            "letter": "M",
+            "us": 10,
+            "uk": 14,
+            "eu": 42,
+            "jp": 13,
+            "kr": 66
+          },
+          {
+            "letter": "L",
+            "us": 12,
+            "uk": 16,
+            "eu": 44,
+            "jp": 15,
+            "kr": 77
+          },
+          {
+            "letter": "L",
+            "us": 14,
+            "uk": 18,
+            "eu": 46,
+            "jp": 17,
+            "kr": 77
+          },
+          {
+            "letter": "XL",
+            "us": 16,
+            "uk": 20,
+            "eu": 48,
+            "jp": 19,
+            "kr": 88
+          }
+        ]
+      },
+      "menTops": {
+        "label": "Men — tops",
+        "ko": "남성 상의",
+        "source": "Common US/UK/EU/JP/KR conversion table",
+        "note": "US numeric ≈ chest inches; KR 90–110 is chest cm nominal.",
+        "rows": [
+          {
+            "letter": "XS",
+            "us": 34,
+            "uk": 34,
+            "eu": 44,
+            "jp": "XS",
+            "kr": 85
+          },
+          {
+            "letter": "S",
+            "us": 36,
+            "uk": 36,
+            "eu": 46,
+            "jp": "S",
+            "kr": 90
+          },
+          {
+            "letter": "M",
+            "us": 38,
+            "uk": 38,
+            "eu": 48,
+            "jp": "M",
+            "kr": 95
+          },
+          {
+            "letter": "L",
+            "us": 40,
+            "uk": 40,
+            "eu": 50,
+            "jp": "L",
+            "kr": 100
+          },
+          {
+            "letter": "XL",
+            "us": 42,
+            "uk": 42,
+            "eu": 52,
+            "jp": "XL",
+            "kr": 105
+          },
+          {
+            "letter": "XXL",
+            "us": 44,
+            "uk": 44,
+            "eu": 54,
+            "jp": "XXL",
+            "kr": 110
+          }
+        ]
+      },
+      "womenBottoms": {
+        "label": "Women — bottoms",
+        "ko": "여성 하의",
+        "source": "Common US/UK/EU/JP/KR bottoms conversion table",
+        "note": "Waist cm is body measurement, not garment measurement.",
+        "rows": [
+          {
+            "letter": "XS",
+            "us": 2,
+            "uk": 6,
+            "eu": 34,
+            "jp": 5,
+            "kr": 44,
+            "waistCm": 63
+          },
+          {
+            "letter": "S",
+            "us": 4,
+            "uk": 8,
+            "eu": 36,
+            "jp": 7,
+            "kr": 55,
+            "waistCm": 66
+          },
+          {
+            "letter": "S",
+            "us": 6,
+            "uk": 10,
+            "eu": 38,
+            "jp": 9,
+            "kr": 55,
+            "waistCm": 69
+          },
+          {
+            "letter": "M",
+            "us": 8,
+            "uk": 12,
+            "eu": 40,
+            "jp": 11,
+            "kr": 66,
+            "waistCm": 72
+          },
+          {
+            "letter": "M",
+            "us": 10,
+            "uk": 14,
+            "eu": 42,
+            "jp": 13,
+            "kr": 66,
+            "waistCm": 76
+          },
+          {
+            "letter": "L",
+            "us": 12,
+            "uk": 16,
+            "eu": 44,
+            "jp": 15,
+            "kr": 77,
+            "waistCm": 80
+          },
+          {
+            "letter": "L",
+            "us": 14,
+            "uk": 18,
+            "eu": 46,
+            "jp": 17,
+            "kr": 77,
+            "waistCm": 85
+          },
+          {
+            "letter": "XL",
+            "us": 16,
+            "uk": 20,
+            "eu": 48,
+            "jp": 19,
+            "kr": 88,
+            "waistCm": 90
+          }
+        ]
+      },
+      "menBottoms": {
+        "label": "Men — bottoms",
+        "ko": "남성 하의",
+        "source": "Common US/UK/EU/JP/KR bottoms conversion table",
+        "note": "US waist inches = EU − 16 (e.g. US 32 = EU 48).",
+        "rows": [
+          {
+            "letter": "S",
+            "us": 28,
+            "uk": 28,
+            "eu": 44,
+            "jp": "S",
+            "kr": 76,
+            "waistCm": 71
+          },
+          {
+            "letter": "M",
+            "us": 30,
+            "uk": 30,
+            "eu": 46,
+            "jp": "M",
+            "kr": 81,
+            "waistCm": 76
+          },
+          {
+            "letter": "M",
+            "us": 32,
+            "uk": 32,
+            "eu": 48,
+            "jp": "M",
+            "kr": 81,
+            "waistCm": 81
+          },
+          {
+            "letter": "L",
+            "us": 34,
+            "uk": 34,
+            "eu": 50,
+            "jp": "L",
+            "kr": 86,
+            "waistCm": 86
+          },
+          {
+            "letter": "L",
+            "us": 36,
+            "uk": 36,
+            "eu": 52,
+            "jp": "L",
+            "kr": 91,
+            "waistCm": 91
+          },
+          {
+            "letter": "XL",
+            "us": 38,
+            "uk": 38,
+            "eu": 54,
+            "jp": "XL",
+            "kr": 96,
+            "waistCm": 97
+          },
+          {
+            "letter": "XXL",
+            "us": 40,
+            "uk": 40,
+            "eu": 56,
+            "jp": "XXL",
+            "kr": 101,
+            "waistCm": 102
+          }
+        ]
+      },
+      "kids": {
+        "label": "Kids",
+        "ko": "키즈",
+        "source": "Common kids letter/height conversion table",
+        "note": "Sized by height (cm) in EU/JP/KR.",
+        "rows": [
+          {
+            "letter": "2Y",
+            "us": "2T",
+            "uk": "2",
+            "eu": 92,
+            "jp": 90,
+            "kr": 90,
+            "heightCm": 92
+          },
+          {
+            "letter": "3-4Y",
+            "us": "4T",
+            "uk": "3-4",
+            "eu": 104,
+            "jp": 100,
+            "kr": 100,
+            "heightCm": 104
+          },
+          {
+            "letter": "5-6Y",
+            "us": "6",
+            "uk": "5-6",
+            "eu": 116,
+            "jp": 110,
+            "kr": 110,
+            "heightCm": 116
+          },
+          {
+            "letter": "7-8Y",
+            "us": "8",
+            "uk": "7-8",
+            "eu": 128,
+            "jp": 120,
+            "kr": 120,
+            "heightCm": 128
+          },
+          {
+            "letter": "9-10Y",
+            "us": "10",
+            "uk": "9-10",
+            "eu": 140,
+            "jp": 130,
+            "kr": 130,
+            "heightCm": 140
+          },
+          {
+            "letter": "11-12Y",
+            "us": "12",
+            "uk": "11-12",
+            "eu": 152,
+            "jp": 140,
+            "kr": 140,
+            "heightCm": 152
+          }
+        ]
+      }
+    },
+    "bra": {
+      "bands": {
+        "label": "Bra band sizes",
+        "ko": "브라 밴드 사이즈",
+        "source": "Common US/UK/EU/FR/JP/AU band conversion",
+        "note": "Cup letters (A–H) are the same across these systems; EU cup volumes can differ slightly.",
+        "rows": [
+          {
+            "us": 28,
+            "uk": 28,
+            "eu": 60,
+            "fr": 75,
+            "jp": 60,
+            "au": 6
+          },
+          {
+            "us": 30,
+            "uk": 30,
+            "eu": 65,
+            "fr": 80,
+            "jp": 65,
+            "au": 8
+          },
+          {
+            "us": 32,
+            "uk": 32,
+            "eu": 70,
+            "fr": 85,
+            "jp": 70,
+            "au": 10
+          },
+          {
+            "us": 34,
+            "uk": 34,
+            "eu": 75,
+            "fr": 90,
+            "jp": 75,
+            "au": 12
+          },
+          {
+            "us": 36,
+            "uk": 36,
+            "eu": 80,
+            "fr": 95,
+            "jp": 80,
+            "au": 14
+          },
+          {
+            "us": 38,
+            "uk": 38,
+            "eu": 85,
+            "fr": 100,
+            "jp": 85,
+            "au": 16
+          },
+          {
+            "us": 40,
+            "uk": 40,
+            "eu": 90,
+            "fr": 105,
+            "jp": 90,
+            "au": 18
+          }
+        ]
+      }
+    },
+    "rings": {
+      "label": "Ring sizes",
+      "ko": "반지 사이즈",
+      "source": "US: circ = 36.537 + 2.5535 × US (mm) · EU/ISO = inner circumference · UK letters ≈ 0.64 mm per half step · JP/KR = 3 × diameter − 38",
+      "note": "Measure the inner circumference of a ring that fits, or wrap a strip of paper around your finger and measure. Brands vary ±1 size.",
+      "rows": [
+        {
+          "us": 3,
+          "uk": "F½",
+          "eu": 44,
+          "innerMm": 44.2,
+          "diameterMm": 14.07,
+          "jp": 4,
+          "kr": 4,
+          "cn": 4
+        },
+        {
+          "us": 3.5,
+          "uk": "G½",
+          "eu": 46,
+          "innerMm": 45.5,
+          "diameterMm": 14.48,
+          "jp": 5,
+          "kr": 5,
+          "cn": 5
+        },
+        {
+          "us": 4,
+          "uk": "H½",
+          "eu": 47,
+          "innerMm": 46.8,
+          "diameterMm": 14.9,
+          "jp": 7,
+          "kr": 7,
+          "cn": 7
+        },
+        {
+          "us": 4.5,
+          "uk": "I½",
+          "eu": 48,
+          "innerMm": 48,
+          "diameterMm": 15.28,
+          "jp": 8,
+          "kr": 8,
+          "cn": 8
+        },
+        {
+          "us": 5,
+          "uk": "J½",
+          "eu": 49,
+          "innerMm": 49.3,
+          "diameterMm": 15.69,
+          "jp": 9,
+          "kr": 9,
+          "cn": 9
+        },
+        {
+          "us": 5.5,
+          "uk": "K½",
+          "eu": 51,
+          "innerMm": 50.6,
+          "diameterMm": 16.11,
+          "jp": 10,
+          "kr": 10,
+          "cn": 10
+        },
+        {
+          "us": 6,
+          "uk": "L½",
+          "eu": 52,
+          "innerMm": 51.9,
+          "diameterMm": 16.52,
+          "jp": 12,
+          "kr": 12,
+          "cn": 12
+        },
+        {
+          "us": 6.5,
+          "uk": "M½",
+          "eu": 53,
+          "innerMm": 53.1,
+          "diameterMm": 16.9,
+          "jp": 13,
+          "kr": 13,
+          "cn": 13
+        },
+        {
+          "us": 7,
+          "uk": "N½",
+          "eu": 54,
+          "innerMm": 54.4,
+          "diameterMm": 17.32,
+          "jp": 14,
+          "kr": 14,
+          "cn": 14
+        },
+        {
+          "us": 7.5,
+          "uk": "O½",
+          "eu": 56,
+          "innerMm": 55.7,
+          "diameterMm": 17.73,
+          "jp": 15,
+          "kr": 15,
+          "cn": 15
+        },
+        {
+          "us": 8,
+          "uk": "P½",
+          "eu": 57,
+          "innerMm": 57,
+          "diameterMm": 18.14,
+          "jp": 16,
+          "kr": 16,
+          "cn": 16
+        },
+        {
+          "us": 8.5,
+          "uk": "Q½",
+          "eu": 58,
+          "innerMm": 58.2,
+          "diameterMm": 18.53,
+          "jp": 18,
+          "kr": 18,
+          "cn": 18
+        },
+        {
+          "us": 9,
+          "uk": "R½",
+          "eu": 60,
+          "innerMm": 59.5,
+          "diameterMm": 18.94,
+          "jp": 19,
+          "kr": 19,
+          "cn": 19
+        },
+        {
+          "us": 9.5,
+          "uk": "S½",
+          "eu": 61,
+          "innerMm": 60.8,
+          "diameterMm": 19.35,
+          "jp": 20,
+          "kr": 20,
+          "cn": 20
+        },
+        {
+          "us": 10,
+          "uk": "T½",
+          "eu": 62,
+          "innerMm": 62.1,
+          "diameterMm": 19.77,
+          "jp": 21,
+          "kr": 21,
+          "cn": 21
+        },
+        {
+          "us": 10.5,
+          "uk": "U½",
+          "eu": 63,
+          "innerMm": 63.3,
+          "diameterMm": 20.15,
+          "jp": 22,
+          "kr": 22,
+          "cn": 22
+        },
+        {
+          "us": 11,
+          "uk": "V½",
+          "eu": 65,
+          "innerMm": 64.6,
+          "diameterMm": 20.56,
+          "jp": 24,
+          "kr": 24,
+          "cn": 24
+        },
+        {
+          "us": 11.5,
+          "uk": "W½",
+          "eu": 66,
+          "innerMm": 65.9,
+          "diameterMm": 20.98,
+          "jp": 25,
+          "kr": 25,
+          "cn": 25
+        },
+        {
+          "us": 12,
+          "uk": "X½",
+          "eu": 67,
+          "innerMm": 67.2,
+          "diameterMm": 21.39,
+          "jp": 26,
+          "kr": 26,
+          "cn": 26
+        },
+        {
+          "us": 12.5,
+          "uk": "Y½",
+          "eu": 69,
+          "innerMm": 68.5,
+          "diameterMm": 21.8,
+          "jp": 27,
+          "kr": 27,
+          "cn": 27
+        },
+        {
+          "us": 13,
+          "uk": "Z½",
+          "eu": 70,
+          "innerMm": 69.7,
+          "diameterMm": 22.19,
+          "jp": 29,
+          "kr": 29,
+          "cn": 29
+        }
+      ]
+    },
+    "paper": {
+      "label": "Paper sizes",
+      "ko": "종이 규격",
+      "source": "ISO 216 (A/B series), ISO 269 (C series), US customary (Letter, Legal, Tabloid)",
+      "note": "Photo sizes are nominal print sizes.",
+      "rows": [
+        {
+          "name": "A0",
+          "series": "ISO A",
+          "mm": [
+            841,
+            1189
+          ],
+          "inch": [
+            33.11,
+            46.81
+          ]
+        },
+        {
+          "name": "A1",
+          "series": "ISO A",
+          "mm": [
+            594,
+            841
+          ],
+          "inch": [
+            23.39,
+            33.11
+          ]
+        },
+        {
+          "name": "A2",
+          "series": "ISO A",
+          "mm": [
+            420,
+            594
+          ],
+          "inch": [
+            16.54,
+            23.39
+          ]
+        },
+        {
+          "name": "A3",
+          "series": "ISO A",
+          "mm": [
+            297,
+            420
+          ],
+          "inch": [
+            11.69,
+            16.54
+          ]
+        },
+        {
+          "name": "A4",
+          "series": "ISO A",
+          "mm": [
+            210,
+            297
+          ],
+          "inch": [
+            8.27,
+            11.69
+          ]
+        },
+        {
+          "name": "A5",
+          "series": "ISO A",
+          "mm": [
+            148,
+            210
+          ],
+          "inch": [
+            5.83,
+            8.27
+          ]
+        },
+        {
+          "name": "A6",
+          "series": "ISO A",
+          "mm": [
+            105,
+            148
+          ],
+          "inch": [
+            4.13,
+            5.83
+          ]
+        },
+        {
+          "name": "A7",
+          "series": "ISO A",
+          "mm": [
+            74,
+            105
+          ],
+          "inch": [
+            2.91,
+            4.13
+          ]
+        },
+        {
+          "name": "A8",
+          "series": "ISO A",
+          "mm": [
+            52,
+            74
+          ],
+          "inch": [
+            2.05,
+            2.91
+          ]
+        },
+        {
+          "name": "A9",
+          "series": "ISO A",
+          "mm": [
+            37,
+            52
+          ],
+          "inch": [
+            1.46,
+            2.05
+          ]
+        },
+        {
+          "name": "A10",
+          "series": "ISO A",
+          "mm": [
+            26,
+            37
+          ],
+          "inch": [
+            1.02,
+            1.46
+          ]
+        },
+        {
+          "name": "B0",
+          "series": "ISO B",
+          "mm": [
+            1000,
+            1414
+          ],
+          "inch": [
+            39.37,
+            55.67
+          ]
+        },
+        {
+          "name": "B1",
+          "series": "ISO B",
+          "mm": [
+            707,
+            1000
+          ],
+          "inch": [
+            27.83,
+            39.37
+          ]
+        },
+        {
+          "name": "B2",
+          "series": "ISO B",
+          "mm": [
+            500,
+            707
+          ],
+          "inch": [
+            19.69,
+            27.83
+          ]
+        },
+        {
+          "name": "B3",
+          "series": "ISO B",
+          "mm": [
+            353,
+            500
+          ],
+          "inch": [
+            13.9,
+            19.69
+          ]
+        },
+        {
+          "name": "B4",
+          "series": "ISO B",
+          "mm": [
+            250,
+            353
+          ],
+          "inch": [
+            9.84,
+            13.9
+          ]
+        },
+        {
+          "name": "B5",
+          "series": "ISO B",
+          "mm": [
+            176,
+            250
+          ],
+          "inch": [
+            6.93,
+            9.84
+          ]
+        },
+        {
+          "name": "B6",
+          "series": "ISO B",
+          "mm": [
+            125,
+            176
+          ],
+          "inch": [
+            4.92,
+            6.93
+          ]
+        },
+        {
+          "name": "C4",
+          "series": "ISO C",
+          "mm": [
+            229,
+            324
+          ],
+          "inch": [
+            9.02,
+            12.76
+          ]
+        },
+        {
+          "name": "C5",
+          "series": "ISO C",
+          "mm": [
+            162,
+            229
+          ],
+          "inch": [
+            6.38,
+            9.02
+          ]
+        },
+        {
+          "name": "C6",
+          "series": "ISO C",
+          "mm": [
+            114,
+            162
+          ],
+          "inch": [
+            4.49,
+            6.38
+          ]
+        },
+        {
+          "name": "Letter",
+          "series": "US",
+          "mm": [
+            216,
+            279
+          ],
+          "inch": [
+            8.5,
+            11
+          ]
+        },
+        {
+          "name": "Legal",
+          "series": "US",
+          "mm": [
+            216,
+            356
+          ],
+          "inch": [
+            8.5,
+            14
+          ]
+        },
+        {
+          "name": "Tabloid / Ledger",
+          "series": "US",
+          "mm": [
+            279,
+            432
+          ],
+          "inch": [
+            11,
+            17
+          ]
+        },
+        {
+          "name": "Executive",
+          "series": "US",
+          "mm": [
+            184,
+            267
+          ],
+          "inch": [
+            7.25,
+            10.5
+          ]
+        },
+        {
+          "name": "Half Letter",
+          "series": "US",
+          "mm": [
+            140,
+            216
+          ],
+          "inch": [
+            5.5,
+            8.5
+          ]
+        },
+        {
+          "name": "4 × 6 in",
+          "series": "Photo",
+          "mm": [
+            102,
+            152
+          ],
+          "inch": [
+            4,
+            6
+          ]
+        },
+        {
+          "name": "5 × 7 in",
+          "series": "Photo",
+          "mm": [
+            127,
+            178
+          ],
+          "inch": [
+            5,
+            7
+          ]
+        },
+        {
+          "name": "8 × 10 in",
+          "series": "Photo",
+          "mm": [
+            203,
+            254
+          ],
+          "inch": [
+            8,
+            10
+          ]
+        }
+      ]
+    }
+  },
+  "cookingDensities": [
+    {
+      "ingredient": "All-purpose flour",
+      "ko": "밀가루(중력분)",
+      "low": 120,
+      "high": 130,
+      "note": "Spooned & levelled ≈ 120 g; scooped ≈ 130 g"
+    },
+    {
+      "ingredient": "Granulated sugar",
+      "ko": "백설탕",
+      "low": 200,
+      "high": 210,
+      "note": "White granulated"
+    },
+    {
+      "ingredient": "Brown sugar (packed)",
+      "ko": "흑설탕(꾹 눌러 담은)",
+      "low": 213,
+      "high": 225,
+      "note": "Packed into the cup"
+    },
+    {
+      "ingredient": "Powdered / icing sugar",
+      "ko": "슈거파우더",
+      "low": 115,
+      "high": 125,
+      "note": "Sifted is lighter"
+    },
+    {
+      "ingredient": "Butter",
+      "ko": "버터",
+      "low": 226,
+      "high": 228,
+      "note": "1 US cup = 2 sticks ≈ 227 g"
+    },
+    {
+      "ingredient": "Water",
+      "ko": "물",
+      "low": 236,
+      "high": 237,
+      "note": "1 US cup = 236.588 mL"
+    },
+    {
+      "ingredient": "Milk",
+      "ko": "우유",
+      "low": 240,
+      "high": 245,
+      "note": "Whole milk"
+    },
+    {
+      "ingredient": "Uncooked white rice",
+      "ko": "쌀(생)",
+      "low": 185,
+      "high": 200,
+      "note": "Medium/long grain"
+    },
+    {
+      "ingredient": "Rolled oats",
+      "ko": "오트밀(압착귀리)",
+      "low": 90,
+      "high": 100,
+      "note": "Dry"
+    },
+    {
+      "ingredient": "Cocoa powder",
+      "ko": "코코아파우더",
+      "low": 85,
+      "high": 100,
+      "note": "Sifted is lighter"
+    },
+    {
+      "ingredient": "Honey",
+      "ko": "꿀",
+      "low": 340,
+      "high": 355,
+      "note": "Dense syrup"
+    },
+    {
+      "ingredient": "Table salt",
+      "ko": "소금(정제염)",
+      "low": 288,
+      "high": 300,
+      "note": "Fine table salt"
+    },
+    {
+      "ingredient": "Olive oil",
+      "ko": "올리브오일",
+      "low": 215,
+      "high": 218,
+      "note": "1 US cup ≈ 216 g"
+    },
+    {
+      "ingredient": "Plain yogurt",
+      "ko": "플레인 요거트",
+      "low": 240,
+      "high": 250,
+      "note": "Full-fat"
+    },
+    {
+      "ingredient": "Almond flour",
+      "ko": "아몬드가루",
+      "low": 95,
+      "high": 100,
+      "note": "Sifted"
+    },
+    {
+      "ingredient": "Cornstarch",
+      "ko": "옥수수전분",
+      "low": 120,
+      "high": 130,
+      "note": "Spooned & levelled"
+    }
+  ],
+  "ovenGasMarks": [
+    {
+      "gas": "¼",
+      "c": 110,
+      "f": 225
+    },
+    {
+      "gas": "½",
+      "c": 120,
+      "f": 250
+    },
+    {
+      "gas": "1",
+      "c": 140,
+      "f": 275
+    },
+    {
+      "gas": "2",
+      "c": 150,
+      "f": 300
+    },
+    {
+      "gas": "3",
+      "c": 160,
+      "f": 325
+    },
+    {
+      "gas": "4",
+      "c": 180,
+      "f": 350
+    },
+    {
+      "gas": "5",
+      "c": 190,
+      "f": 375
+    },
+    {
+      "gas": "6",
+      "c": 200,
+      "f": 400
+    },
+    {
+      "gas": "7",
+      "c": 220,
+      "f": 425
+    },
+    {
+      "gas": "8",
+      "c": 230,
+      "f": 450
+    },
+    {
+      "gas": "9",
+      "c": 240,
+      "f": 475
+    }
+  ]
+}
