@@ -297,7 +297,8 @@
   }
   function renderRecents() {
     var el = $("recentBox"); if (!el) return;
-    if (!state.recents.length) { el.innerHTML = ""; return; }
+    if (!state.recents.length) { el.style.display = "none"; el.innerHTML = ""; return; }
+    el.style.display = "";
     el.innerHTML = '<div class="row" style="margin-top:4px"><span class="small muted" style="font-weight:700">' + L("Recent", "최근 변환") + '</span>' +
       state.recents.map(function (r, i) { return '<button type="button" class="chip small" data-act="recent:' + i + '">' + esc(recentLabel(r)) + "</button>"; }).join("") +
       '<button type="button" class="chip small" data-act="recent:clear">' + L("Clear", "지우기") + "</button></div>";
@@ -341,14 +342,14 @@
       var hlIdx = -1;
       if (hl.shoe && hl.shoe.group === ch.shoeGender) { hlIdx = chart.rows.indexOf(hl.shoe.row); }
       h += table(["US", "UK", "EU", "JP (cm)", "KR (mm)", "CN (mm)"], chart.rows.map(function (r) { return [num(r.us, 1), num(r.uk, 1), num(r.eu, 1), num(r.jpCm, 1), r.krMm, r.cnMm]; }), hlIdx);
-      h += '<p class="note">' + esc(chart.source) + "<br>" + esc(L(chart.note, chart.note)) + "</p>";
+      h += '<p class="note">' + esc(chart.source) + "<br>" + esc(L(chart.note, "브랜드·모델에 따라 실측이 다릅니다. 스포츠 브랜드는 EU 대비 반 사이즈 작게 나오기도 하니 구매 전 브랜드 사이즈표를 확인하세요.")) + "</p>";
     } else if (ch.seg === "apparel") {
       h += segBar([["womenTops", L("Women tops", "여성 상의")], ["womenBottoms", L("Women bottoms", "여성 하의")], ["menTops", L("Men tops", "남성 상의")], ["menBottoms", L("Men bottoms", "남성 하의")], ["kids", L("Kids", "키즈")]], "charts.apparelGroup", ch.apparelGroup);
       var g = DATA.charts.apparel[ch.apparelGroup];
       var rows = g.rows.map(function (r) { var line = [r.letter, r.us, r.uk, r.eu, r.jp, r.kr]; if (ch.apparelGroup === "womenBottoms" || ch.apparelGroup === "menBottoms") line.push(r.waistCm); return line; });
       var heads = [L("Size", "사이즈"), "US", "UK", "EU", "JP", "KR"]; if (ch.apparelGroup === "womenBottoms" || ch.apparelGroup === "menBottoms") heads.push(L("Waist cm", "허리 cm"));
       h += table(heads, rows, -1);
-      h += '<p class="note">' + esc(g.source) + "<br>" + esc(L(g.note, g.note)) + "</p>";
+      h += '<p class="note">' + esc(g.source) + "<br>" + esc(L(g.note, "널리 쓰이는 국제 변환표 기준이며 브랜드별 실측·핏이 다릅니다.")) + "</p>";
     } else if (ch.seg === "bra") {
       var b = DATA.charts.bra.bands;
       h += table(["US", "UK", "EU", "FR", "JP", "AU"], b.rows.map(function (r) { return [r.us, r.uk, r.eu, r.fr, r.jp, r.au]; }), -1);
